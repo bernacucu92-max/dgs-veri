@@ -1,1 +1,14 @@
-
+[
+  {
+    "universiteAdi": "Örnek Üniversitesi",
+    "fakulteAdi": "Mühendislik Fakültesi",
+    "bolumAdi": "Bilgisayar Mühendisliği",
+    "sehir": "Ankara",
+    "universiteTuru": "Devlet",
+    "puanTuru": "SAY",
+    "tabanPuan": 350.25,
+    "tavanPuan": 380.10,
+    "tabanSiralama": 7000,
+    "kontenjan": 15
+  }
+]
