@@ -1,1 +1,9 @@
-
+[
+  {
+    "id": 1,
+    "baslik": "DGS Başvuruları Başladı",
+    "aciklama": "Başvurular ais.osym.gov.tr üzerinden yapılır.",
+    "tarih": "2026-06-01",
+    "onemliMi": true
+  }
+]
