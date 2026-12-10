@@ -1,18 +1,4 @@
 [
-  {
-    "universiteAdi": "Örnek Üniversitesi",
-    "fakulteAdi": "Mühendislik Fakültesi",
-    "bolumAdi": "Bilgisayar Mühendisliği",
-    "sehir": "Ankara",
-    "universiteTuru": "Devlet",
-    "puanTuru": "SAY",
-    "tabanPuan": 350.25,
-    "tavanPuan": 380.10,
-    "tabanSiralama": 7000,
-    "kontenjan": 15
-  }
-]
-[
 {"universiteAdi": "Abdullah Gül Üniversitesi", "fakulteAdi": "İnsan ve Toplum Bilimleri Fakültesi", "bolumAdi": "Siyaset Bilimi ve Uluslararası İlişkiler (İngilizce)", "sehir": "Kayseri", "universiteTuru": "Devlet", "puanTuru": "EA", "tabanPuan": 187.71296, "tavanPuan": 189.5479, "tabanSiralama": 0, "kontenjan": 4},
 {"universiteAdi": "Abdullah Gül Üniversitesi", "fakulteAdi": "Mimarlık Fakültesi", "bolumAdi": "Mimarlık (İngilizce)", "sehir": "Kayseri", "universiteTuru": "Devlet", "puanTuru": "SAY", "tabanPuan": 268.23048, "tavanPuan": 272.98413, "tabanSiralama": 0, "kontenjan": 3},
 {"universiteAdi": "Abdullah Gül Üniversitesi", "fakulteAdi": "Mühendislik Fakültesi", "bolumAdi": "Bilgisayar Mühendisliği (İngilizce)", "sehir": "Kayseri", "universiteTuru": "Devlet", "puanTuru": "SAY", "tabanPuan": 316.68844, "tavanPuan": 323.35158, "tabanSiralama": 0, "kontenjan": 3},
