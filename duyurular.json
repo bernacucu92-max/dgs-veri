@@ -1,9 +1,16 @@
 [
-  {
-    "id": 1,
-    "baslik": "DGS Başvuruları Başladı",
-    "aciklama": "Başvurular ais.osym.gov.tr üzerinden yapılır.",
-    "tarih": "2026-06-01",
-    "onemliMi": true
-  }
+{"id": 1, "baslik": "2027-DGS başvuruları başlıyor", "aciklama": "Başvurular 26 Mayıs - 3 Haziran 2027 arasında ÖSYM Aday İşlemleri Sistemi (ais.osym.gov.tr) üzerinden alınacak. Sınav ücreti ve başvuru koşulları ÖSYM'nin yayımlayacağı kılavuzda duyurulacak.", "tarih": "2027-05-26", "onemliMi": true},
+{"id": 2, "baslik": "2027-DGS başvurularının son günü", "aciklama": "Normal başvuru döneminin son günü 3 Haziran 2027 Perşembe. Başvurunu bu tarihe kadar tamamla.", "tarih": "2027-06-03", "onemliMi": true},
+{"id": 3, "baslik": "2027-DGS geç başvuru günü", "aciklama": "Normal başvuruyu kaçıranlar için geç başvuru günü 15 Haziran 2027 Salı olarak belirlendi. Ayrıntılar başvuru kılavuzunda yer alacak.", "tarih": "2027-06-15", "onemliMi": true},
+{"id": 4, "baslik": "2027-DGS sınav günü", "aciklama": "Dikey Geçiş Sınavı 18 Temmuz 2027 Pazar günü uygulanacak. Sınav yeri ve saati sınav giriş belgesinde yer alır.", "tarih": "2027-07-18", "onemliMi": true},
+{"id": 5, "baslik": "2027-DGS sonuçları (planlanan)", "aciklama": "Sonuçların 12 Ağustos 2027'de açıklanması planlanıyor. Sonuçlar ÖSYM sonuç sisteminden (sonuc.osym.gov.tr) T.C. kimlik numarası ve aday şifresiyle öğrenilir.", "tarih": "2027-08-12", "onemliMi": true},
+{"id": 6, "baslik": "2027-DGS tercih dönemi (tahmini)", "aciklama": "ÖSYM 2027 tercih tarihlerini henüz açıklamadı; sonuçların ardından duyurulacak. Bu tarih tahminidir: 2026'da tercihler 27 Ağustos - 3 Eylül arasında alınmıştı.", "tarih": "2027-08-27", "onemliMi": false},
+{"id": 7, "baslik": "2027 ÖSYM sınav takvimi açıklandı", "aciklama": "ÖSYM, 2027 yılı sınav takvimini 28 Ekim 2026'da açıkladı. DGS 18 Temmuz 2027'de yapılacak.", "tarih": "2026-10-28", "onemliMi": false},
+{"id": 8, "baslik": "2026-DGS ek yerleştirme sonuçları açıklandı", "aciklama": "2026-DGS ek yerleştirme sonuçları 28 Ekim 2026'da ÖSYM sonuç sisteminde ilan edildi.", "tarih": "2026-10-28", "onemliMi": false},
+{"id": 9, "baslik": "2026-DGS ek tercih dönemi", "aciklama": "Ek tercihler 15 - 22 Ekim 2026 tarihleri arasında alındı.", "tarih": "2026-10-15", "onemliMi": false},
+{"id": 10, "baslik": "2026-DGS yerleştirme sonuçları açıklandı", "aciklama": "2026-DGS yerleştirme sonuçları 8 Eylül 2026'da açıklandı.", "tarih": "2026-09-08", "onemliMi": false},
+{"id": 11, "baslik": "2026-DGS tercih dönemi", "aciklama": "Tercihler 27 Ağustos - 3 Eylül 2026 tarihleri arasında alındı.", "tarih": "2026-08-27", "onemliMi": false},
+{"id": 12, "baslik": "2026-DGS sonuçları açıklandı", "aciklama": "2026-DGS sonuçları 13 Ağustos 2026'da saat 16.00'dan itibaren sonuc.osym.gov.tr adresinden erişime açıldı.", "tarih": "2026-08-13", "onemliMi": false},
+{"id": 13, "baslik": "2026-DGS yapıldı", "aciklama": "Dikey Geçiş Sınavı 19 Temmuz 2026 Pazar günü uygulandı.", "tarih": "2026-07-19", "onemliMi": false},
+{"id": 14, "baslik": "2026-DGS başvuruları", "aciklama": "2026-DGS başvuruları 15 Mayıs - 2 Haziran 2026 tarihleri arasında alındı.", "tarih": "2026-05-15", "onemliMi": false}
 ]
